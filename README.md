@@ -13,17 +13,17 @@ The goal is to classify images of hazelnuts into normal and defect categories.
    - Compare against prompts for normal vs defect-categories
    - Return predictions and ground truths
 3. Commit your changes to this branch.
-4. Merge this branch into `main`.
-5. Run the merged code on the dataset and print a confusion matrix.
+4. Run defect classification on the `hazelnut` subset and verify the results.
+5. Merge this branch into `main`.
 
 **All code edits must be made in this branch before merging.**
 
 
 ## References
-- [CLIP](https://openai.com/blog/clip/)
-- [MVTec-AD](https://www.mvtec.com/content/mvtec-ad/)
-- [Pydantic](https://pydantic-docs.helpmanual.io/)
-- [CLIP-AC](https://arxiv.org/abs/2303.14814)
+- [CLIP](https://github.com/openai/CLIP)
+- [MVTec-AD](https://www.mvtec.com/company/research/datasets/mvtec-ad)
+- [Pydantic](https://docs.pydantic.dev/latest/)
+- [CLIP-AC (WinCLIP)](https://arxiv.org/abs/2303.14814)
   - See section 4.1 in the WinCLIP paper for a 
     basic two-class design for anomaly classification.
   - Extend this to a defect classification problem for multiple defect classes for this task.
